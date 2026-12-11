@@ -1,0 +1,53 @@
+{
+  "name": "geo-mcp",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "playwright-core": "^1.49.0"
+  },
+  "scripts": {
+    "launch": "node scripts/launch.mjs",
+    "selftest": "node scripts/selftest.mjs",
+    "probe": "node scripts/probe.mjs",
+    "mcp": "node src/server.mjs",
+    "e2e": "node scripts/e2e.mjs",
+    "verify-report": "node scripts/verify-report.mjs",
+    "verify-evidence": "node scripts/verify-evidence.mjs",
+    "security": "node scripts/security.mjs"
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "description": "Which websites AI cites for your category, and which never mention you. Reads the answer a human just received, verifies every cited URL, and reports the sources winning questions you lose.",
+  "keywords": [
+    "mcp",
+    "geo",
+    "aeo",
+    "seo",
+    "ai-visibility",
+    "citations",
+    "answer-engine",
+    "llm",
+    "claude",
+    "chatgpt"
+  ],
+  "license": "MIT",
+  "bin": {
+    "geo-mcp": "src/server.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/goonerunc/geo-mcp"
+  },
+  "homepage": "https://app.openskills.workers.dev/",
+  "bugs": {
+    "url": "https://github.com/goonerunc/geo-mcp/issues"
+  }
+}
